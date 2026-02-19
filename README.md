@@ -1,0 +1,1 @@
+# Ransomware_Akira_IOCs
